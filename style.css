@@ -1,0 +1,36 @@
+/* Basic page styling */
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #111;
+    color: #fff;
+    font-family: sans-serif;
+}
+
+canvas {
+    display: block;
+    background: #222;
+}
+
+#hud {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #fff;
+    font-size: 18px;
+    z-index: 10;
+}
+
+#hud span {
+    margin-right: 20px;
+}
+
+/* Example filter animation */
+canvas.animate-filter {
+    animation: hueRotate 5s infinite linear;
+}
+
+@keyframes hueRotate {
+    from { filter: hue-rotate(0deg); }
+    to { filter: hue-rotate(360deg); }
+}
